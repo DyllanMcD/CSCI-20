@@ -1,11 +1,10 @@
 //Libraries included in this code
+#include <iostream>
 #include <cstdio> // includes printf library
 #include <array> // includes array library
 #include <vector> //indcludes vector library
-#include <string> //includes string library used ot use strings
-#include <iostream>
 int main(){
-    //Three different arrays 
+    // Three different arrays 
     std::array<int, 3> a1 = {1,2,3};
     std::array<float, 3> a2 = {1,2,3};
     std::array<char, 5> a3 = {'H','e','l','l','o'};
