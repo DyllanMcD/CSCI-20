@@ -10,7 +10,7 @@ int main(){
     int incrementSize = 10;
     int startingNumber = 0;
     bool check = true;
-        std::printf("Our goal number is %d, Our starting number is %d \n", totalGoal, startingNumber);
+        std::printf("Our goal number is %d, And our starting number is %d \n", totalGoal, startingNumber);
     while (check) {
         if (totalGoal > startingNumber){startingNumber = incrementSize+startingNumber;}
         else {check = false;}
