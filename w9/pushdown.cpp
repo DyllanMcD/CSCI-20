@@ -1,8 +1,4 @@
-#include <cstdio>
-#include <vector>
-
-using namespace std;
-
+#include"header.hpp"
 
 int main(){
     vector<int> lv = {};

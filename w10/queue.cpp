@@ -1,8 +1,4 @@
-#include <cstdio>
-#include <vector>
-
-using std::vector;
-using std::printf;
+#include"header.hpp"
 
 void print_queue(vector<int> q) {
     for(int i=0; i<q.size(); i++){
