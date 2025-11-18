@@ -11,7 +11,7 @@ int main(){
     int startingNumber = 0;
     bool check = true;
         std::printf("Our goal number is %d, And our starting number is %d \n", totalGoal, startingNumber);
-    while (check) {
+    while (check) { 
         if (totalGoal > startingNumber){startingNumber = incrementSize+startingNumber;}
         else {check = false;}
         std::printf("The starting number is now equal to %d \n", startingNumber);
