@@ -11,7 +11,7 @@ operations:
 int main() {
     stack<int> calcStack = {};
 
-    calcStack.push(4);
+    calcStack.push(3);
     calcStack.push(10000);
     calcStack.push(2);
     calcStack.push(9);
