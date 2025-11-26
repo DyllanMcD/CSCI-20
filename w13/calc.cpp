@@ -6,14 +6,15 @@ operations:
     subtraction = 9997
     multiplication = 9998
     division = 9999
+    modulo = 10000
 */
 int main() {
     stack<int> calcStack = {};
 
+    calcStack.push(4);
+    calcStack.push(10000);
+    calcStack.push(2);
     calcStack.push(9);
-    calcStack.push(9997);
-    calcStack.push(5);
-    calcStack.push(5);
     calcStack.push(9996);
     
     calcStack = evaluate(calcStack);
@@ -81,13 +82,27 @@ stack<int> evaluate (stack<int> calcStack) {
             calcStack.push(temp);
             return evaluate(calcStack);
         }
-    }else{
-    printf("FAIL\n");
+    }else if(x == 10000){
+        int y = calcStack.top();
+        calcStack.pop();
+        int z = calcStack.top();
+        calcStack.pop();
+        if (calcStack.empty()) {
+            calcStack.push(modulo(y,z));
+        }else {
+            int temp = calcStack.top();
+            calcStack.pop();
+            calcStack.push(modulo(y,z));
+            calcStack.push(temp);
+            return evaluate(calcStack);}
+        }else {
+        printf("FAILED TO CALCULATE\n");
     }
     return calcStack;
 }
-int addition (int y, int z)       {return y / z;}
+int addition (int y, int z)       {return y + z;}
 int subtraction (int y, int z)    {return y - z;}
 int multiplication (int y, int z) {return y * z;}
 int division (int y, int z)       {return y / z;}
+int modulo (int y, int z)         {return y % z;}
 
