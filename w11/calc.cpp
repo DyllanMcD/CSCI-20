@@ -96,7 +96,7 @@ stack<int> evaluate (stack<int> calcStack) {
             calcStack.push(temp);
             return evaluate(calcStack);}
         }else {
-        printf("FAILED TO CALCULATE\n");
+        printf("FAIL\n");
     }
     return calcStack;
 }
