@@ -105,4 +105,3 @@ int subtraction (int y, int z)    {return y - z;}
 int multiplication (int y, int z) {return y * z;}
 int division (int y, int z)       {return y / z;}
 int modulo (int y, int z)         {return y % z;}
-
