@@ -20,7 +20,6 @@ int main(){
     array<int, 3> a1 = {1,2,3};
     array<float, 3> a2 = {1,2,3};
     array<char, 5> a3 = {'H','e','l','l','o'};
->>>>>>> 08cb169 (bloon)
     // Three array Prints
     printf("%i,\n", a1[0]);
     printf("%f,\n", a2[0]);
