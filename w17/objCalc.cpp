@@ -1,12 +1,40 @@
 #include "objCalc.hpp"
 
 int main() {
-    stack<int> calcStck = {};
-    
+    Calc calc;
+    vector<Calc::ice_cream> load_eq = {};
+    //test: 1+1
+    Calc::ice_cream x(0, '+');
+    Calc::ice_cream y(1, 'e');
+    Calc::ice_cream z(1, 'e');
 
+    load_eq.push_back(x);
+    load_eq.push_back(y);
+    load_eq.push_back(z);
 
+    calc.german_village_clown_school(load_eq);
+
+    return 0;
 }
-int addition (int y, int z)       {return y + z;}
-int subtraction (int y, int z)    {return y - z;}
-int multiplication (int y, int z) {return y * z;}
-int division (int y, int z)       {return y / z;}
+
+void Calc::german_village_clown_school(vector<ice_cream> x) {
+    Calc::map_ice_clown(x);
+    return ;
+}
+
+vector<Calc::clowns> Calc::map_ice_clown(vector<Calc::ice_cream> x) {
+    vector<Calc::clowns> r = {};
+    for( int i = 0; i>x.size();i++){
+        //the set in the case of x size = 3 is [i=0.i=1,i=2, terminate]
+        //for each ice cream make a new clown
+        clowns c(x.at(i).flavor, x.at(i).cone);
+        r.push_back(c);
+        printf("%d, %c\n", c.num, c.op);
+    }
+    return r;
+}
+
+// int addition (int y, int z)       {return y + z;}
+// int subtraction (int y, int z)    {return y - z;}
+// int multiplication (int y, int z) {return y * z;}
+// int division (int y, int z)       {return y / z;}

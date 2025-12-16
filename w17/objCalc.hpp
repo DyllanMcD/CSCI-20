@@ -1,6 +1,8 @@
 #include<cstdio>
 #include<stack>
+#include<vector>
 
+using std::vector;
 using std::printf;
 using std::stack;
 
@@ -33,24 +35,45 @@ we'll use a struct to make a more complex stack holding both operations and "int
     - stack of type dicho b/c dicho assistsin evaluation
 
 -problem: we need to be able to load a stack(st) in proper order. [unsolved]
-
+    -get data from user
+        - How:
+        - Where: Constructor(limits object to single use) or function
+            - take formatted user data map
 -problem: we need a way to evaluate a full stack. [unsolved]
 
 */
 
 class Calc {
 private:
-    struct dicho{
+      struct clowns {
         int num;
-        char oper;
+        char op;
+        clowns(int a, char b){
+            num = a;
+            op = b;
+        }
     };
-    stack<dicho> st;
-    int subtraction (int, int);    
-    int addition (int, int);
-    int multiplication (int, int); 
-    int division (int, int);       
+    stack<clowns> clown_bakery;
+    int addition(int, int);
+    int subtraction(int, int);
+    int multiplication(int, int);
+    int division(int, int); 
 public:
-}
+    struct ice_cream {
+        int flavor;
+        char cone;
+        ice_cream(int a, char b) {
+            flavor = a;
+            cone = b;
+        }
+    };
+    //tol function
+    vector<clowns> map_ice_clown(vector<ice_cream>);
+    //Calc();
+
+    // -this loads the stack
+    void german_village_clown_school(vector<ice_cream>);    
+};
 
 
 
