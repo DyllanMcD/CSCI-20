@@ -12,9 +12,9 @@ int main() {
     stack<int> calcStack = {};
 
     calcStack.push(3);
-    calcStack.push(10000);
-    calcStack.push(2);
-    calcStack.push(9);
+    calcStack.push(9998);
+    calcStack.push(5);
+    calcStack.push(5);
     calcStack.push(9996);
     
     calcStack = evaluate(calcStack);

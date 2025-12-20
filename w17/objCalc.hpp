@@ -45,34 +45,33 @@ we'll use a struct to make a more complex stack holding both operations and "int
 
 class Calc {
 private:
-      struct clowns {
+    struct RPN {
         int num;
         char op;
-        clowns(int a, char b){
+        RPN(int a, char b){
             num = a;
             op = b;
         }
     };
-    stack<clowns> clown_bakery;
-    int addition(int, int);
-    int subtraction(int, int);
-    int multiplication(int, int);
-    int division(int, int); 
+    stack<RPN> final_eq;
+    // int addition(int, int);
+    // int subtraction(int, int);
+    // int multiplication(int, int);
+    // int division(int, int); 
 public:
-    struct ice_cream {
+    struct secret {
         int flavor;
         char cone;
-        ice_cream(int a, char b) {
+        secret(int a, char b) {
             flavor = a;
             cone = b;
         }
     };
-    //tol function
-    vector<clowns> map_ice_clown(vector<ice_cream>);
-    //Calc();
-
-    // -this loads the stack
-    void german_village_clown_school(vector<ice_cream>);    
+    //tool function
+    vector<RPN> map_ice_clown(vector<secret>);
+    //this loads the stack
+    void german_village_clown_school(vector<secret>);   
+     
 };
 
 

@@ -15,6 +15,7 @@ ops:
     subtraction = 9997
     multiplication = 9998
     division = 9999
+    modulo = 10000
 */
 
 int main();

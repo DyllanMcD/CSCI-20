@@ -2,34 +2,37 @@
 
 int main() {
     Calc calc;
-    vector<Calc::ice_cream> load_eq = {};
-    //test: 1+1
-    Calc::ice_cream x(0, '+');
-    Calc::ice_cream y(1, 'e');
-    Calc::ice_cream z(1, 'e');
+    vector<Calc::secret> load_eq = {};
+
+    // test: 1 + 1
+    Calc::secret x(0, '+');
+    Calc::secret y(1, 'e');
+    Calc::secret z(1, 'e');
 
     load_eq.push_back(x);
     load_eq.push_back(y);
     load_eq.push_back(z);
 
     calc.german_village_clown_school(load_eq);
-
     return 0;
 }
 
-void Calc::german_village_clown_school(vector<ice_cream> x) {
-    Calc::map_ice_clown(x);
+void Calc::german_village_clown_school(vector<secret> x) {
+    vector<Calc::RPN> mapping = map_ice_clown(x);
+    for (int i=x.size; i<=0; i--) {
+        final_eq.push(x.at(i));
+    }
     return ;
 }
 
-vector<Calc::clowns> Calc::map_ice_clown(vector<Calc::ice_cream> x) {
-    vector<Calc::clowns> r = {};
-    for( int i = 0; i>x.size();i++){
-        //the set in the case of x size = 3 is [i=0.i=1,i=2, terminate]
-        //for each ice cream make a new clown
-        clowns c(x.at(i).flavor, x.at(i).cone);
+vector<Calc::RPN> Calc::map_ice_clown(vector<Calc::secret> x) {
+    vector<Calc::RPN> r = {};
+    for(int i = 0; i<x.size(); i++) {
+        // the set in the case of x.size = 3 is [i=0,i=1,i=2, TERMINATE]
+        // for each ice cream, make a new clown
+        RPN c(x.at(i).flavor, x.at(i).cone);
         r.push_back(c);
-        printf("%d, %c\n", c.num, c.op);
+        // printf("%d, %c\n", c.num, c.op);
     }
     return r;
 }
